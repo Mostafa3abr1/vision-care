@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Large / generated artifacts (do not commit)
+archive/
+vision_care_colab_data.zip
+checkpoints/
+*.pt
+*.tmp

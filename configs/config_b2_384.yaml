@@ -1,0 +1,36 @@
+# Milestone 3: Higher-resolution EfficientNet-B2 (384x384)
+
+paths:
+  raw_csv: "archive/full_df.csv"
+  raw_images_dir: "archive/ODIR-5K/ODIR-5K/Training Images"
+  preprocessed_images_dir: "archive/preprocessed_images"
+  processed_dir: "data/processed"
+  splits_csv: "data/processed/odir_splits.csv"
+  test_csv: "data/processed/odir_test.csv"
+  dev_csv: "data/processed/odir_dev_folds.csv"
+  checkpoint_dir: "checkpoints_b2_384"
+
+data:
+  image_size: 384          # Larger resolution to preserve small DR microaneurysms/exudates
+  use_preprocessed: true
+  num_classes: 2
+  class_names: ["DR", "Glaucoma"]
+  test_size: 0.15
+  n_folds: 5
+  random_seed: 42
+
+model:
+  backbone: "efficientnet_b2"
+  pretrained: true
+  drop_rate: 0.3
+
+train:
+  batch_size: 16           # Fits T4 (16 GB) comfortably at 384px with AMP
+  num_workers: 2
+  head_epochs: 5
+  finetune_epochs: 20      # Slightly longer fine-tune since B0 baseline peaked at epoch 19-20
+  head_lr: 1.0e-3
+  finetune_lr: 1.0e-4
+  weight_decay: 1.0e-4
+  use_amp: true
+  threshold: 0.5

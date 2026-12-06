@@ -1,0 +1,36 @@
+# Project Configuration for Retinal Fundus PoC
+
+paths:
+  raw_csv: "archive/full_df.csv"
+  raw_images_dir: "archive/ODIR-5K/ODIR-5K/Training Images"
+  preprocessed_images_dir: "archive/preprocessed_images"
+  processed_dir: "data/processed"
+  splits_csv: "data/processed/odir_splits.csv"
+  test_csv: "data/processed/odir_test.csv"
+  dev_csv: "data/processed/odir_dev_folds.csv"
+  checkpoint_dir: "checkpoints"
+
+data:
+  image_size: 224          # 224 for EfficientNet-B0 / RETFound; can bump to 260/384 later
+  use_preprocessed: true   # true = use archive/preprocessed_images (512x512), false = raw Training Images
+  num_classes: 2           # Multi-label outputs: [DR, Glaucoma]; Normal = both 0
+  class_names: ["DR", "Glaucoma"]
+  test_size: 0.15          # locked patient-level test set; implemented as 1 of round(1/0.15)=7 folds (~14.3%)
+  n_folds: 5               # StratifiedGroupKFold folds on remaining 85% dev set
+  random_seed: 42
+
+model:
+  backbone: "efficientnet_b0"
+  pretrained: true
+  drop_rate: 0.3
+
+train:
+  batch_size: 32           # fits comfortably on a T4 (16 GB) with AMP at 224px
+  num_workers: 2
+  head_epochs: 5
+  finetune_epochs: 15
+  head_lr: 1.0e-3
+  finetune_lr: 1.0e-4
+  weight_decay: 1.0e-4
+  use_amp: true
+  threshold: 0.5           # fixed for the baseline; tuned on out-of-fold predictions in Milestone 3

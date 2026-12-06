@@ -1,0 +1,698 @@
+ID,filename,image_path,eye_side,Patient Age,Patient Sex,eye_keywords,dr,glaucoma,composite_class
+6,6_right.jpg,archive/preprocessed_images/6_right.jpg,right,60,Male,moderate non proliferative retinopathy，epiretinal membrane,1,0,dr
+37,37_right.jpg,archive/preprocessed_images/37_right.jpg,right,41,Male,normal fundus,0,0,normal
+38,38_right.jpg,archive/preprocessed_images/38_right.jpg,right,75,Male,normal fundus,0,0,normal
+61,61_right.jpg,archive/preprocessed_images/61_right.jpg,right,59,Male,normal fundus,0,0,normal
+81,81_right.jpg,archive/preprocessed_images/81_right.jpg,right,66,Male,moderate non proliferative retinopathy，cataract,1,0,dr
+110,110_right.jpg,archive/preprocessed_images/110_right.jpg,right,69,Male,normal fundus,0,0,normal
+120,120_right.jpg,archive/preprocessed_images/120_right.jpg,right,43,Male,proliferative diabetic retinopathy，hypertensive retinopathy,1,0,dr
+127,127_right.jpg,archive/preprocessed_images/127_right.jpg,right,52,Male,proliferative diabetic retinopathy，hypertensive retinopathy,1,0,dr
+150,150_right.jpg,archive/preprocessed_images/150_right.jpg,right,62,Male,normal fundus,0,0,normal
+174,174_right.jpg,archive/preprocessed_images/174_right.jpg,right,71,Female,normal fundus,0,0,normal
+193,193_right.jpg,archive/preprocessed_images/193_right.jpg,right,53,Male,mild nonproliferative retinopathy,1,0,dr
+249,249_right.jpg,archive/preprocessed_images/249_right.jpg,right,64,Male,proliferative diabetic retinopathy,1,0,dr
+271,271_right.jpg,archive/preprocessed_images/271_right.jpg,right,46,Male,normal fundus,0,0,normal
+274,274_right.jpg,archive/preprocessed_images/274_right.jpg,right,53,Male,mild nonproliferative retinopathy,1,0,dr
+280,280_right.jpg,archive/preprocessed_images/280_right.jpg,right,54,Male,moderate non proliferative retinopathy,1,0,dr
+288,288_right.jpg,archive/preprocessed_images/288_right.jpg,right,57,Female,moderate non proliferative retinopathy,1,0,dr
+289,289_right.jpg,archive/preprocessed_images/289_right.jpg,right,57,Male,mild nonproliferative retinopathy,1,0,dr
+309,309_right.jpg,archive/preprocessed_images/309_right.jpg,right,52,Female,moderate non proliferative retinopathy,1,0,dr
+341,341_right.jpg,archive/preprocessed_images/341_right.jpg,right,66,Female,moderate non proliferative retinopathy,1,0,dr
+361,361_right.jpg,archive/preprocessed_images/361_right.jpg,right,59,Male,moderate non proliferative retinopathy,1,0,dr
+364,364_right.jpg,archive/preprocessed_images/364_right.jpg,right,45,Male,normal fundus,0,0,normal
+367,367_right.jpg,archive/preprocessed_images/367_right.jpg,right,53,Male,moderate non proliferative retinopathy,1,0,dr
+370,370_right.jpg,archive/preprocessed_images/370_right.jpg,right,57,Male,normal fundus,0,0,normal
+394,394_right.jpg,archive/preprocessed_images/394_right.jpg,right,63,Male,normal fundus,0,0,normal
+408,408_right.jpg,archive/preprocessed_images/408_right.jpg,right,47,Female,normal fundus,0,0,normal
+418,418_right.jpg,archive/preprocessed_images/418_right.jpg,right,51,Female,normal fundus,0,0,normal
+435,435_right.jpg,archive/preprocessed_images/435_right.jpg,right,68,Male,macular epiretinal membrane，moderate non proliferative retinopathy,1,0,dr
+437,437_right.jpg,archive/preprocessed_images/437_right.jpg,right,53,Female,macular epiretinal membrane，mild nonproliferative retinopathy,1,0,dr
+463,463_right.jpg,archive/preprocessed_images/463_right.jpg,right,45,Male,normal fundus,0,0,normal
+466,466_right.jpg,archive/preprocessed_images/466_right.jpg,right,62,Male,moderate non proliferative retinopathy，laser spot,1,0,dr
+497,497_right.jpg,archive/preprocessed_images/497_right.jpg,right,53,Male,moderate non proliferative retinopathy，laser spot,1,0,dr
+503,503_right.jpg,archive/preprocessed_images/503_right.jpg,right,37,Male,normal fundus,0,0,normal
+546,546_right.jpg,archive/preprocessed_images/546_right.jpg,right,30,Male,moderate non proliferative retinopathy,1,0,dr
+555,555_right.jpg,archive/preprocessed_images/555_right.jpg,right,55,Male,normal fundus,0,0,normal
+563,563_right.jpg,archive/preprocessed_images/563_right.jpg,right,62,Female,moderate non proliferative retinopathy,1,0,dr
+578,578_right.jpg,archive/preprocessed_images/578_right.jpg,right,42,Male,mild nonproliferative retinopathy,1,0,dr
+584,584_right.jpg,archive/preprocessed_images/584_right.jpg,right,56,Male,normal fundus,0,0,normal
+616,616_right.jpg,archive/preprocessed_images/616_right.jpg,right,45,Female,moderate non proliferative retinopathy,1,0,dr
+619,619_right.jpg,archive/preprocessed_images/619_right.jpg,right,56,Female,moderate non proliferative retinopathy,1,0,dr
+647,647_right.jpg,archive/preprocessed_images/647_right.jpg,right,64,Male,moderate non proliferative retinopathy,1,0,dr
+655,655_right.jpg,archive/preprocessed_images/655_right.jpg,right,50,Female,normal fundus,0,0,normal
+672,672_right.jpg,archive/preprocessed_images/672_right.jpg,right,68,Male,mild nonproliferative retinopathy,1,0,dr
+705,705_right.jpg,archive/preprocessed_images/705_right.jpg,right,61,Male,normal fundus,0,0,normal
+718,718_right.jpg,archive/preprocessed_images/718_right.jpg,right,52,Male,moderate non proliferative retinopathy，myelinated nerve fibers,1,0,dr
+735,735_right.jpg,archive/preprocessed_images/735_right.jpg,right,77,Male,macular epiretinal membrane，mild nonproliferative retinopathy,1,0,dr
+763,763_right.jpg,archive/preprocessed_images/763_right.jpg,right,59,Male,moderate non proliferative retinopathy，atrophic change,1,0,dr
+796,796_right.jpg,archive/preprocessed_images/796_right.jpg,right,64,Male,moderate non proliferative retinopathy，epiretinal membrane,1,0,dr
+802,802_right.jpg,archive/preprocessed_images/802_right.jpg,right,46,Male,moderate non proliferative retinopathy,1,0,dr
+831,831_right.jpg,archive/preprocessed_images/831_right.jpg,right,54,Male,pathological myopia，moderate non proliferative retinopathy,1,0,dr
+832,832_right.jpg,archive/preprocessed_images/832_right.jpg,right,61,Male,normal fundus,0,0,normal
+880,880_right.jpg,archive/preprocessed_images/880_right.jpg,right,70,Male,drusen，moderate non proliferative retinopathy,1,0,dr
+893,893_right.jpg,archive/preprocessed_images/893_right.jpg,right,34,Male,normal fundus,0,0,normal
+897,897_right.jpg,archive/preprocessed_images/897_right.jpg,right,65,Male,normal fundus,0,0,normal
+919,919_right.jpg,archive/preprocessed_images/919_right.jpg,right,45,Male,normal fundus,0,0,normal
+934,934_right.jpg,archive/preprocessed_images/934_right.jpg,right,72,Female,diabetic retinopathy，dry age-related macular degeneration,1,0,dr
+952,952_right.jpg,archive/preprocessed_images/952_right.jpg,right,76,Female,macular epiretinal membrane，mild nonproliferative retinopathy,1,0,dr
+964,964_right.jpg,archive/preprocessed_images/964_right.jpg,right,71,Male,moderate non proliferative retinopathy，macular epiretinal membrane,1,0,dr
+996,996_right.jpg,archive/preprocessed_images/996_right.jpg,right,56,Male,normal fundus,0,0,normal
+1115,1115_right.jpg,archive/preprocessed_images/1115_right.jpg,right,81,Female,normal fundus,0,0,normal
+1119,1119_right.jpg,archive/preprocessed_images/1119_right.jpg,right,65,Male,normal fundus,0,0,normal
+1142,1142_right.jpg,archive/preprocessed_images/1142_right.jpg,right,60,Female,normal fundus,0,0,normal
+1164,1164_right.jpg,archive/preprocessed_images/1164_right.jpg,right,67,Female,normal fundus,0,0,normal
+1198,1198_right.jpg,archive/preprocessed_images/1198_right.jpg,right,44,Female,normal fundus,0,0,normal
+1210,1210_right.jpg,archive/preprocessed_images/1210_right.jpg,right,62,Male,glaucoma,0,1,glaucoma
+1213,1213_right.jpg,archive/preprocessed_images/1213_right.jpg,right,76,Male,glaucoma，myopia retinopathy,0,1,glaucoma
+1242,1242_right.jpg,archive/preprocessed_images/1242_right.jpg,right,1,Female,normal fundus,0,0,normal
+1256,1256_right.jpg,archive/preprocessed_images/1256_right.jpg,right,84,Male,glaucoma,0,1,glaucoma
+1276,1276_right.jpg,archive/preprocessed_images/1276_right.jpg,right,63,Male,glaucoma,0,1,glaucoma
+1279,1279_right.jpg,archive/preprocessed_images/1279_right.jpg,right,84,Female,glaucoma，myopia retinopathy,0,1,glaucoma
+1284,1284_right.jpg,archive/preprocessed_images/1284_right.jpg,right,42,Male,glaucoma,0,1,glaucoma
+1301,1301_right.jpg,archive/preprocessed_images/1301_right.jpg,right,68,Male,glaucoma,0,1,glaucoma
+1318,1318_right.jpg,archive/preprocessed_images/1318_right.jpg,right,61,Female,glaucoma,0,1,glaucoma
+1319,1319_right.jpg,archive/preprocessed_images/1319_right.jpg,right,61,Male,glaucoma,0,1,glaucoma
+1327,1327_right.jpg,archive/preprocessed_images/1327_right.jpg,right,74,Female,glaucoma,0,1,glaucoma
+1345,1345_right.jpg,archive/preprocessed_images/1345_right.jpg,right,49,Female,glaucoma,0,1,glaucoma
+1351,1351_right.jpg,archive/preprocessed_images/1351_right.jpg,right,36,Male,glaucoma,0,1,glaucoma
+1377,1377_right.jpg,archive/preprocessed_images/1377_right.jpg,right,64,Female,glaucoma，hypertensive retinopathy,0,1,glaucoma
+1388,1388_right.jpg,archive/preprocessed_images/1388_right.jpg,right,62,Male,glaucoma,0,1,glaucoma
+1428,1428_right.jpg,archive/preprocessed_images/1428_right.jpg,right,71,Female,normal fundus,0,0,normal
+1434,1434_right.jpg,archive/preprocessed_images/1434_right.jpg,right,54,Male,moderate non proliferative retinopathy，suspected glaucoma,1,1,both
+1439,1439_right.jpg,archive/preprocessed_images/1439_right.jpg,right,60,Female,normal fundus,0,0,normal
+1447,1447_right.jpg,archive/preprocessed_images/1447_right.jpg,right,56,Male,normal fundus,0,0,normal
+1452,1452_right.jpg,archive/preprocessed_images/1452_right.jpg,right,57,Male,normal fundus,0,0,normal
+1470,1470_right.jpg,archive/preprocessed_images/1470_right.jpg,right,42,Male,glaucoma,0,1,glaucoma
+1477,1477_right.jpg,archive/preprocessed_images/1477_right.jpg,right,71,Female,glaucoma,0,1,glaucoma
+1478,1478_right.jpg,archive/preprocessed_images/1478_right.jpg,right,35,Male,normal fundus,0,0,normal
+1489,1489_right.jpg,archive/preprocessed_images/1489_right.jpg,right,76,Female,normal fundus,0,0,normal
+1890,1890_right.jpg,archive/preprocessed_images/1890_right.jpg,right,55,Female,normal fundus,0,0,normal
+1977,1977_right.jpg,archive/preprocessed_images/1977_right.jpg,right,70,Male,glaucoma,0,1,glaucoma
+1999,1999_right.jpg,archive/preprocessed_images/1999_right.jpg,right,60,Male,epiretinal membrane，lens dust，glaucoma,0,1,glaucoma
+2020,2020_right.jpg,archive/preprocessed_images/2020_right.jpg,right,51,Male,normal fundus,0,0,normal
+2030,2030_right.jpg,archive/preprocessed_images/2030_right.jpg,right,66,Male,mild nonproliferative retinopathy，glaucoma，vitreous degeneration,1,1,both
+2064,2064_right.jpg,archive/preprocessed_images/2064_right.jpg,right,56,Female,hypertensive retinopathy，diabetic retinopathy,1,0,dr
+2125,2125_right.jpg,archive/preprocessed_images/2125_right.jpg,right,83,Female,normal fundus,0,0,normal
+2168,2168_right.jpg,archive/preprocessed_images/2168_right.jpg,right,64,Female,cataract，laser spot，moderate non proliferative retinopathy,1,0,dr
+2175,2175_right.jpg,archive/preprocessed_images/2175_right.jpg,right,63,Male,normal fundus,0,0,normal
+2334,2334_right.jpg,archive/preprocessed_images/2334_right.jpg,right,63,Female,normal fundus,0,0,normal
+2338,2338_right.jpg,archive/preprocessed_images/2338_right.jpg,right,64,Male,normal fundus,0,0,normal
+2349,2349_right.jpg,archive/preprocessed_images/2349_right.jpg,right,45,Male,normal fundus,0,0,normal
+2360,2360_right.jpg,archive/preprocessed_images/2360_right.jpg,right,66,Male,normal fundus,0,0,normal
+2361,2361_right.jpg,archive/preprocessed_images/2361_right.jpg,right,46,Male,normal fundus,0,0,normal
+2371,2371_right.jpg,archive/preprocessed_images/2371_right.jpg,right,57,Female,normal fundus,0,0,normal
+2390,2390_right.jpg,archive/preprocessed_images/2390_right.jpg,right,67,Male,normal fundus,0,0,normal
+2397,2397_right.jpg,archive/preprocessed_images/2397_right.jpg,right,58,Male,normal fundus,0,0,normal
+2403,2403_right.jpg,archive/preprocessed_images/2403_right.jpg,right,55,Female,normal fundus,0,0,normal
+2408,2408_right.jpg,archive/preprocessed_images/2408_right.jpg,right,78,Female,normal fundus,0,0,normal
+2421,2421_right.jpg,archive/preprocessed_images/2421_right.jpg,right,51,Female,normal fundus,0,0,normal
+2432,2432_right.jpg,archive/preprocessed_images/2432_right.jpg,right,45,Female,normal fundus,0,0,normal
+2433,2433_right.jpg,archive/preprocessed_images/2433_right.jpg,right,33,Female,normal fundus,0,0,normal
+2438,2438_right.jpg,archive/preprocessed_images/2438_right.jpg,right,56,Female,normal fundus,0,0,normal
+2442,2442_right.jpg,archive/preprocessed_images/2442_right.jpg,right,54,Male,normal fundus,0,0,normal
+2456,2456_right.jpg,archive/preprocessed_images/2456_right.jpg,right,48,Male,normal fundus,0,0,normal
+2463,2463_right.jpg,archive/preprocessed_images/2463_right.jpg,right,41,Female,normal fundus,0,0,normal
+2474,2474_right.jpg,archive/preprocessed_images/2474_right.jpg,right,58,Female,normal fundus,0,0,normal
+2475,2475_right.jpg,archive/preprocessed_images/2475_right.jpg,right,53,Male,normal fundus,0,0,normal
+2485,2485_right.jpg,archive/preprocessed_images/2485_right.jpg,right,56,Female,normal fundus,0,0,normal
+2509,2509_right.jpg,archive/preprocessed_images/2509_right.jpg,right,72,Female,normal fundus,0,0,normal
+2521,2521_right.jpg,archive/preprocessed_images/2521_right.jpg,right,78,Female,normal fundus,0,0,normal
+2522,2522_right.jpg,archive/preprocessed_images/2522_right.jpg,right,60,Male,normal fundus,0,0,normal
+2529,2529_right.jpg,archive/preprocessed_images/2529_right.jpg,right,59,Female,normal fundus,0,0,normal
+2547,2547_right.jpg,archive/preprocessed_images/2547_right.jpg,right,59,Male,normal fundus,0,0,normal
+2548,2548_right.jpg,archive/preprocessed_images/2548_right.jpg,right,49,Male,normal fundus,0,0,normal
+2580,2580_right.jpg,archive/preprocessed_images/2580_right.jpg,right,59,Male,normal fundus，lens dust,0,0,normal
+2585,2585_right.jpg,archive/preprocessed_images/2585_right.jpg,right,56,Male,normal fundus,0,0,normal
+2596,2596_right.jpg,archive/preprocessed_images/2596_right.jpg,right,63,Female,normal fundus,0,0,normal
+2597,2597_right.jpg,archive/preprocessed_images/2597_right.jpg,right,61,Male,normal fundus,0,0,normal
+2601,2601_right.jpg,archive/preprocessed_images/2601_right.jpg,right,67,Male,normal fundus,0,0,normal
+2613,2613_right.jpg,archive/preprocessed_images/2613_right.jpg,right,64,Male,normal fundus,0,0,normal
+2617,2617_right.jpg,archive/preprocessed_images/2617_right.jpg,right,65,Male,normal fundus,0,0,normal
+2623,2623_right.jpg,archive/preprocessed_images/2623_right.jpg,right,45,Female,normal fundus,0,0,normal
+2628,2628_right.jpg,archive/preprocessed_images/2628_right.jpg,right,48,Male,normal fundus,0,0,normal
+2640,2640_right.jpg,archive/preprocessed_images/2640_right.jpg,right,49,Male,normal fundus,0,0,normal
+2645,2645_right.jpg,archive/preprocessed_images/2645_right.jpg,right,51,Female,normal fundus,0,0,normal
+2647,2647_right.jpg,archive/preprocessed_images/2647_right.jpg,right,43,Male,normal fundus,0,0,normal
+2651,2651_right.jpg,archive/preprocessed_images/2651_right.jpg,right,55,Female,normal fundus,0,0,normal
+2654,2654_right.jpg,archive/preprocessed_images/2654_right.jpg,right,76,Male,normal fundus,0,0,normal
+2657,2657_right.jpg,archive/preprocessed_images/2657_right.jpg,right,56,Female,normal fundus,0,0,normal
+2658,2658_right.jpg,archive/preprocessed_images/2658_right.jpg,right,48,Male,normal fundus,0,0,normal
+2659,2659_right.jpg,archive/preprocessed_images/2659_right.jpg,right,56,Male,normal fundus,0,0,normal
+2660,2660_right.jpg,archive/preprocessed_images/2660_right.jpg,right,66,Female,normal fundus,0,0,normal
+2667,2667_right.jpg,archive/preprocessed_images/2667_right.jpg,right,68,Female,normal fundus,0,0,normal
+2668,2668_right.jpg,archive/preprocessed_images/2668_right.jpg,right,45,Male,normal fundus,0,0,normal
+2678,2678_right.jpg,archive/preprocessed_images/2678_right.jpg,right,67,Female,normal fundus,0,0,normal
+2687,2687_right.jpg,archive/preprocessed_images/2687_right.jpg,right,52,Male,normal fundus,0,0,normal
+2689,2689_right.jpg,archive/preprocessed_images/2689_right.jpg,right,41,Female,normal fundus,0,0,normal
+2696,2696_right.jpg,archive/preprocessed_images/2696_right.jpg,right,50,Male,normal fundus,0,0,normal
+2698,2698_right.jpg,archive/preprocessed_images/2698_right.jpg,right,74,Female,normal fundus,0,0,normal
+2706,2706_right.jpg,archive/preprocessed_images/2706_right.jpg,right,56,Male,normal fundus,0,0,normal
+2726,2726_right.jpg,archive/preprocessed_images/2726_right.jpg,right,48,Female,normal fundus,0,0,normal
+2732,2732_right.jpg,archive/preprocessed_images/2732_right.jpg,right,43,Female,normal fundus,0,0,normal
+2733,2733_right.jpg,archive/preprocessed_images/2733_right.jpg,right,56,Male,normal fundus,0,0,normal
+2739,2739_right.jpg,archive/preprocessed_images/2739_right.jpg,right,46,Male,normal fundus,0,0,normal
+2752,2752_right.jpg,archive/preprocessed_images/2752_right.jpg,right,43,Male,normal fundus，lens dust,0,0,normal
+2765,2765_right.jpg,archive/preprocessed_images/2765_right.jpg,right,65,Male,normal fundus,0,0,normal
+2771,2771_right.jpg,archive/preprocessed_images/2771_right.jpg,right,48,Female,normal fundus,0,0,normal
+2778,2778_right.jpg,archive/preprocessed_images/2778_right.jpg,right,56,Female,normal fundus,0,0,normal
+2804,2804_right.jpg,archive/preprocessed_images/2804_right.jpg,right,60,Male,normal fundus,0,0,normal
+2810,2810_right.jpg,archive/preprocessed_images/2810_right.jpg,right,48,Female,normal fundus,0,0,normal
+2828,2828_right.jpg,archive/preprocessed_images/2828_right.jpg,right,60,Male,normal fundus,0,0,normal
+2851,2851_right.jpg,archive/preprocessed_images/2851_right.jpg,right,40,Male,normal fundus,0,0,normal
+2859,2859_right.jpg,archive/preprocessed_images/2859_right.jpg,right,69,Male,normal fundus,0,0,normal
+2862,2862_right.jpg,archive/preprocessed_images/2862_right.jpg,right,51,Female,normal fundus,0,0,normal
+2876,2876_right.jpg,archive/preprocessed_images/2876_right.jpg,right,67,Female,normal fundus,0,0,normal
+2880,2880_right.jpg,archive/preprocessed_images/2880_right.jpg,right,49,Male,normal fundus,0,0,normal
+2881,2881_right.jpg,archive/preprocessed_images/2881_right.jpg,right,66,Male,normal fundus,0,0,normal
+2884,2884_right.jpg,archive/preprocessed_images/2884_right.jpg,right,82,Female,normal fundus,0,0,normal
+2890,2890_right.jpg,archive/preprocessed_images/2890_right.jpg,right,53,Female,normal fundus,0,0,normal
+2893,2893_right.jpg,archive/preprocessed_images/2893_right.jpg,right,62,Female,normal fundus，lens dust,0,0,normal
+2898,2898_right.jpg,archive/preprocessed_images/2898_right.jpg,right,54,Male,normal fundus,0,0,normal
+2904,2904_right.jpg,archive/preprocessed_images/2904_right.jpg,right,26,Male,normal fundus,0,0,normal
+2912,2912_right.jpg,archive/preprocessed_images/2912_right.jpg,right,40,Male,normal fundus,0,0,normal
+2916,2916_right.jpg,archive/preprocessed_images/2916_right.jpg,right,61,Male,normal fundus,0,0,normal
+2919,2919_right.jpg,archive/preprocessed_images/2919_right.jpg,right,63,Male,normal fundus,0,0,normal
+2940,2940_right.jpg,archive/preprocessed_images/2940_right.jpg,right,35,Female,normal fundus,0,0,normal
+2941,2941_right.jpg,archive/preprocessed_images/2941_right.jpg,right,55,Male,normal fundus,0,0,normal
+2955,2955_right.jpg,archive/preprocessed_images/2955_right.jpg,right,53,Female,normal fundus,0,0,normal
+2956,2956_right.jpg,archive/preprocessed_images/2956_right.jpg,right,49,Male,normal fundus,0,0,normal
+2957,2957_right.jpg,archive/preprocessed_images/2957_right.jpg,right,62,Female,normal fundus,0,0,normal
+2975,2975_right.jpg,archive/preprocessed_images/2975_right.jpg,right,71,Female,normal fundus,0,0,normal
+2984,2984_right.jpg,archive/preprocessed_images/2984_right.jpg,right,53,Male,normal fundus,0,0,normal
+2986,2986_right.jpg,archive/preprocessed_images/2986_right.jpg,right,75,Male,normal fundus,0,0,normal
+2988,2988_right.jpg,archive/preprocessed_images/2988_right.jpg,right,58,Female,normal fundus,0,0,normal
+2991,2991_right.jpg,archive/preprocessed_images/2991_right.jpg,right,30,Female,normal fundus,0,0,normal
+2997,2997_right.jpg,archive/preprocessed_images/2997_right.jpg,right,55,Female,normal fundus,0,0,normal
+2999,2999_right.jpg,archive/preprocessed_images/2999_right.jpg,right,63,Male,normal fundus,0,0,normal
+3003,3003_right.jpg,archive/preprocessed_images/3003_right.jpg,right,59,Male,normal fundus,0,0,normal
+3005,3005_right.jpg,archive/preprocessed_images/3005_right.jpg,right,67,Female,normal fundus,0,0,normal
+3014,3014_right.jpg,archive/preprocessed_images/3014_right.jpg,right,55,Female,normal fundus,0,0,normal
+3036,3036_right.jpg,archive/preprocessed_images/3036_right.jpg,right,58,Female,normal fundus,0,0,normal
+3045,3045_right.jpg,archive/preprocessed_images/3045_right.jpg,right,32,Female,normal fundus,0,0,normal
+3051,3051_right.jpg,archive/preprocessed_images/3051_right.jpg,right,56,Male,normal fundus,0,0,normal
+3064,3064_right.jpg,archive/preprocessed_images/3064_right.jpg,right,62,Female,normal fundus,0,0,normal
+3067,3067_right.jpg,archive/preprocessed_images/3067_right.jpg,right,62,Female,normal fundus,0,0,normal
+3068,3068_right.jpg,archive/preprocessed_images/3068_right.jpg,right,58,Male,normal fundus,0,0,normal
+3076,3076_right.jpg,archive/preprocessed_images/3076_right.jpg,right,59,Female,normal fundus,0,0,normal
+3077,3077_right.jpg,archive/preprocessed_images/3077_right.jpg,right,52,Male,normal fundus,0,0,normal
+3080,3080_right.jpg,archive/preprocessed_images/3080_right.jpg,right,76,Male,normal fundus,0,0,normal
+3082,3082_right.jpg,archive/preprocessed_images/3082_right.jpg,right,64,Male,normal fundus,0,0,normal
+3087,3087_right.jpg,archive/preprocessed_images/3087_right.jpg,right,54,Female,normal fundus,0,0,normal
+3089,3089_right.jpg,archive/preprocessed_images/3089_right.jpg,right,56,Male,normal fundus,0,0,normal
+3095,3095_right.jpg,archive/preprocessed_images/3095_right.jpg,right,74,Male,normal fundus,0,0,normal
+3107,3107_right.jpg,archive/preprocessed_images/3107_right.jpg,right,44,Male,normal fundus,0,0,normal
+3108,3108_right.jpg,archive/preprocessed_images/3108_right.jpg,right,62,Female,normal fundus,0,0,normal
+3113,3113_right.jpg,archive/preprocessed_images/3113_right.jpg,right,63,Male,normal fundus,0,0,normal
+3122,3122_right.jpg,archive/preprocessed_images/3122_right.jpg,right,49,Female,normal fundus,0,0,normal
+3125,3125_right.jpg,archive/preprocessed_images/3125_right.jpg,right,52,Male,normal fundus,0,0,normal
+3134,3134_right.jpg,archive/preprocessed_images/3134_right.jpg,right,33,Male,normal fundus,0,0,normal
+3141,3141_right.jpg,archive/preprocessed_images/3141_right.jpg,right,47,Male,normal fundus,0,0,normal
+3142,3142_right.jpg,archive/preprocessed_images/3142_right.jpg,right,61,Male,normal fundus,0,0,normal
+3152,3152_right.jpg,archive/preprocessed_images/3152_right.jpg,right,62,Male,normal fundus,0,0,normal
+3163,3163_right.jpg,archive/preprocessed_images/3163_right.jpg,right,45,Male,normal fundus,0,0,normal
+3169,3169_right.jpg,archive/preprocessed_images/3169_right.jpg,right,63,Male,normal fundus,0,0,normal
+3177,3177_right.jpg,archive/preprocessed_images/3177_right.jpg,right,66,Female,normal fundus,0,0,normal
+3180,3180_right.jpg,archive/preprocessed_images/3180_right.jpg,right,61,Female,normal fundus,0,0,normal
+3181,3181_right.jpg,archive/preprocessed_images/3181_right.jpg,right,43,Female,normal fundus，lens dust,0,0,normal
+3182,3182_right.jpg,archive/preprocessed_images/3182_right.jpg,right,53,Female,normal fundus,0,0,normal
+3193,3193_right.jpg,archive/preprocessed_images/3193_right.jpg,right,54,Female,normal fundus,0,0,normal
+3207,3207_right.jpg,archive/preprocessed_images/3207_right.jpg,right,47,Female,normal fundus,0,0,normal
+3212,3212_right.jpg,archive/preprocessed_images/3212_right.jpg,right,64,Male,normal fundus,0,0,normal
+3221,3221_right.jpg,archive/preprocessed_images/3221_right.jpg,right,53,Male,normal fundus,0,0,normal
+3225,3225_right.jpg,archive/preprocessed_images/3225_right.jpg,right,67,Male,normal fundus,0,0,normal
+3234,3234_right.jpg,archive/preprocessed_images/3234_right.jpg,right,60,Male,normal fundus,0,0,normal
+3246,3246_right.jpg,archive/preprocessed_images/3246_right.jpg,right,42,Male,normal fundus,0,0,normal
+3256,3256_right.jpg,archive/preprocessed_images/3256_right.jpg,right,68,Male,normal fundus,0,0,normal
+3258,3258_right.jpg,archive/preprocessed_images/3258_right.jpg,right,64,Female,normal fundus,0,0,normal
+3266,3266_right.jpg,archive/preprocessed_images/3266_right.jpg,right,57,Female,normal fundus,0,0,normal
+3271,3271_right.jpg,archive/preprocessed_images/3271_right.jpg,right,42,Female,normal fundus,0,0,normal
+3293,3293_right.jpg,archive/preprocessed_images/3293_right.jpg,right,46,Male,normal fundus,0,0,normal
+3302,3302_right.jpg,archive/preprocessed_images/3302_right.jpg,right,56,Male,normal fundus,0,0,normal
+3330,3330_right.jpg,archive/preprocessed_images/3330_right.jpg,right,49,Male,normal fundus,0,0,normal
+3350,3350_right.jpg,archive/preprocessed_images/3350_right.jpg,right,30,Male,normal fundus,0,0,normal
+3361,3361_right.jpg,archive/preprocessed_images/3361_right.jpg,right,64,Male,normal fundus,0,0,normal
+3362,3362_right.jpg,archive/preprocessed_images/3362_right.jpg,right,55,Female,normal fundus,0,0,normal
+3366,3366_right.jpg,archive/preprocessed_images/3366_right.jpg,right,54,Female,normal fundus,0,0,normal
+3375,3375_right.jpg,archive/preprocessed_images/3375_right.jpg,right,54,Male,normal fundus,0,0,normal
+3380,3380_right.jpg,archive/preprocessed_images/3380_right.jpg,right,60,Female,normal fundus,0,0,normal
+3385,3385_right.jpg,archive/preprocessed_images/3385_right.jpg,right,43,Male,normal fundus,0,0,normal
+3386,3386_right.jpg,archive/preprocessed_images/3386_right.jpg,right,49,Male,normal fundus,0,0,normal
+3407,3407_right.jpg,archive/preprocessed_images/3407_right.jpg,right,52,Male,normal fundus,0,0,normal
+3412,3412_right.jpg,archive/preprocessed_images/3412_right.jpg,right,70,Female,normal fundus,0,0,normal
+3415,3415_right.jpg,archive/preprocessed_images/3415_right.jpg,right,70,Female,normal fundus,0,0,normal
+3431,3431_right.jpg,archive/preprocessed_images/3431_right.jpg,right,51,Female,normal fundus,0,0,normal
+3437,3437_right.jpg,archive/preprocessed_images/3437_right.jpg,right,42,Female,normal fundus,0,0,normal
+3439,3439_right.jpg,archive/preprocessed_images/3439_right.jpg,right,61,Female,normal fundus,0,0,normal
+3440,3440_right.jpg,archive/preprocessed_images/3440_right.jpg,right,63,Male,normal fundus,0,0,normal
+3443,3443_right.jpg,archive/preprocessed_images/3443_right.jpg,right,65,Male,normal fundus,0,0,normal
+3445,3445_right.jpg,archive/preprocessed_images/3445_right.jpg,right,51,Male,normal fundus,0,0,normal
+3939,3939_right.jpg,archive/preprocessed_images/3939_right.jpg,right,59,Male,severe nonproliferative retinopathy，hypertensive retinopathy,1,0,dr
+3944,3944_right.jpg,archive/preprocessed_images/3944_right.jpg,right,38,Female,moderate non proliferative retinopathy,1,0,dr
+3946,3946_right.jpg,archive/preprocessed_images/3946_right.jpg,right,55,Male,mild nonproliferative retinopathy,1,0,dr
+3948,3948_right.jpg,archive/preprocessed_images/3948_right.jpg,right,45,Male,mild nonproliferative retinopathy,1,0,dr
+3952,3952_right.jpg,archive/preprocessed_images/3952_right.jpg,right,56,Male,moderate non proliferative retinopathy,1,0,dr
+3956,3956_right.jpg,archive/preprocessed_images/3956_right.jpg,right,42,Male,moderate non proliferative retinopathy,1,0,dr
+3961,3961_right.jpg,archive/preprocessed_images/3961_right.jpg,right,46,Male,mild nonproliferative retinopathy,1,0,dr
+3970,3970_right.jpg,archive/preprocessed_images/3970_right.jpg,right,59,Female,mild nonproliferative retinopathy,1,0,dr
+3986,3986_right.jpg,archive/preprocessed_images/3986_right.jpg,right,69,Female,proliferative diabetic retinopathy，hypertensive retinopathy,1,0,dr
+3996,3996_right.jpg,archive/preprocessed_images/3996_right.jpg,right,44,Female,severe nonproliferative retinopathy,1,0,dr
+4012,4012_right.jpg,archive/preprocessed_images/4012_right.jpg,right,56,Female,mild nonproliferative retinopathy，hypertensive retinopathy,1,0,dr
+4016,4016_right.jpg,archive/preprocessed_images/4016_right.jpg,right,35,Female,normal fundus,0,0,normal
+4030,4030_right.jpg,archive/preprocessed_images/4030_right.jpg,right,49,Female,moderate non proliferative retinopathy,1,0,dr
+4035,4035_right.jpg,archive/preprocessed_images/4035_right.jpg,right,58,Male,mild nonproliferative retinopathy,1,0,dr
+4041,4041_right.jpg,archive/preprocessed_images/4041_right.jpg,right,57,Female,moderate non proliferative retinopathy,1,0,dr
+4044,4044_right.jpg,archive/preprocessed_images/4044_right.jpg,right,62,Male,moderate non proliferative retinopathy,1,0,dr
+4045,4045_right.jpg,archive/preprocessed_images/4045_right.jpg,right,68,Female,mild nonproliferative retinopathy,1,0,dr
+4053,4053_right.jpg,archive/preprocessed_images/4053_right.jpg,right,58,Male,mild nonproliferative retinopathy,1,0,dr
+4080,4080_right.jpg,archive/preprocessed_images/4080_right.jpg,right,44,Male,mild nonproliferative retinopathy,1,0,dr
+4089,4089_right.jpg,archive/preprocessed_images/4089_right.jpg,right,58,Female,moderate non proliferative retinopathy,1,0,dr
+4094,4094_right.jpg,archive/preprocessed_images/4094_right.jpg,right,65,Female,severe nonproliferative retinopathy,1,0,dr
+4096,4096_right.jpg,archive/preprocessed_images/4096_right.jpg,right,61,Female,mild nonproliferative retinopathy,1,0,dr
+4106,4106_right.jpg,archive/preprocessed_images/4106_right.jpg,right,54,Female,mild nonproliferative retinopathy,1,0,dr
+4111,4111_right.jpg,archive/preprocessed_images/4111_right.jpg,right,70,Male,moderate non proliferative retinopathy,1,0,dr
+4113,4113_right.jpg,archive/preprocessed_images/4113_right.jpg,right,50,Male,moderate non proliferative retinopathy,1,0,dr
+4131,4131_right.jpg,archive/preprocessed_images/4131_right.jpg,right,56,Female,proliferative diabetic retinopathy,1,0,dr
+4139,4139_right.jpg,archive/preprocessed_images/4139_right.jpg,right,61,Male,normal fundus,0,0,normal
+4146,4146_right.jpg,archive/preprocessed_images/4146_right.jpg,right,57,Female,moderate non proliferative retinopathy,1,0,dr
+4152,4152_right.jpg,archive/preprocessed_images/4152_right.jpg,right,66,Female,mild nonproliferative retinopathy,1,0,dr
+4154,4154_right.jpg,archive/preprocessed_images/4154_right.jpg,right,63,Female,mild nonproliferative retinopathy,1,0,dr
+4161,4161_right.jpg,archive/preprocessed_images/4161_right.jpg,right,55,Female,moderate non proliferative retinopathy,1,0,dr
+4171,4171_right.jpg,archive/preprocessed_images/4171_right.jpg,right,62,Female,moderate non proliferative retinopathy,1,0,dr
+4185,4185_right.jpg,archive/preprocessed_images/4185_right.jpg,right,65,Female,moderate non proliferative retinopathy,1,0,dr
+4197,4197_right.jpg,archive/preprocessed_images/4197_right.jpg,right,41,Female,mild nonproliferative retinopathy,1,0,dr
+4222,4222_right.jpg,archive/preprocessed_images/4222_right.jpg,right,38,Male,severe nonproliferative retinopathy,1,0,dr
+4239,4239_right.jpg,archive/preprocessed_images/4239_right.jpg,right,62,Male,normal fundus,0,0,normal
+4245,4245_right.jpg,archive/preprocessed_images/4245_right.jpg,right,56,Male,mild nonproliferative retinopathy,1,0,dr
+4246,4246_right.jpg,archive/preprocessed_images/4246_right.jpg,right,56,Female,mild nonproliferative retinopathy,1,0,dr
+4249,4249_right.jpg,archive/preprocessed_images/4249_right.jpg,right,66,Female,moderate non proliferative retinopathy,1,0,dr
+4251,4251_right.jpg,archive/preprocessed_images/4251_right.jpg,right,49,Male,normal fundus,0,0,normal
+4268,4268_right.jpg,archive/preprocessed_images/4268_right.jpg,right,50,Male,severe nonproliferative retinopathy,1,0,dr
+4283,4283_right.jpg,archive/preprocessed_images/4283_right.jpg,right,61,Male,mild nonproliferative retinopathy,1,0,dr
+4294,4294_right.jpg,archive/preprocessed_images/4294_right.jpg,right,57,Female,severe nonproliferative retinopathy,1,0,dr
+4295,4295_right.jpg,archive/preprocessed_images/4295_right.jpg,right,67,Female,mild nonproliferative retinopathy,1,0,dr
+4302,4302_right.jpg,archive/preprocessed_images/4302_right.jpg,right,44,Male,normal fundus,0,0,normal
+4320,4320_right.jpg,archive/preprocessed_images/4320_right.jpg,right,56,Male,moderate non proliferative retinopathy,1,0,dr
+4322,4322_right.jpg,archive/preprocessed_images/4322_right.jpg,right,45,Male,normal fundus,0,0,normal
+4330,4330_right.jpg,archive/preprocessed_images/4330_right.jpg,right,57,Female,mild nonproliferative retinopathy，dry age-related macular degeneration,1,0,dr
+4331,4331_right.jpg,archive/preprocessed_images/4331_right.jpg,right,75,Male,moderate non proliferative retinopathy,1,0,dr
+4332,4332_right.jpg,archive/preprocessed_images/4332_right.jpg,right,43,Male,moderate non proliferative retinopathy,1,0,dr
+4336,4336_right.jpg,archive/preprocessed_images/4336_right.jpg,right,54,Male,moderate non proliferative retinopathy,1,0,dr
+4341,4341_right.jpg,archive/preprocessed_images/4341_right.jpg,right,50,Male,severe nonproliferative retinopathy,1,0,dr
+4343,4343_right.jpg,archive/preprocessed_images/4343_right.jpg,right,45,Male,mild nonproliferative retinopathy,1,0,dr
+4351,4351_right.jpg,archive/preprocessed_images/4351_right.jpg,right,38,Male,normal fundus,0,0,normal
+4354,4354_right.jpg,archive/preprocessed_images/4354_right.jpg,right,39,Male,normal fundus,0,0,normal
+4358,4358_right.jpg,archive/preprocessed_images/4358_right.jpg,right,34,Male,moderate non proliferative retinopathy,1,0,dr
+4368,4368_right.jpg,archive/preprocessed_images/4368_right.jpg,right,38,Male,moderate non proliferative retinopathy,1,0,dr
+4374,4374_right.jpg,archive/preprocessed_images/4374_right.jpg,right,58,Female,mild nonproliferative retinopathy,1,0,dr
+4381,4381_right.jpg,archive/preprocessed_images/4381_right.jpg,right,56,Male,severe nonproliferative retinopathy,1,0,dr
+4386,4386_right.jpg,archive/preprocessed_images/4386_right.jpg,right,54,Female,severe nonproliferative retinopathy,1,0,dr
+4392,4392_right.jpg,archive/preprocessed_images/4392_right.jpg,right,17,Male,mild nonproliferative retinopathy,1,0,dr
+4399,4399_right.jpg,archive/preprocessed_images/4399_right.jpg,right,62,Male,moderate non proliferative retinopathy,1,0,dr
+4403,4403_right.jpg,archive/preprocessed_images/4403_right.jpg,right,56,Male,moderate non proliferative retinopathy,1,0,dr
+4408,4408_right.jpg,archive/preprocessed_images/4408_right.jpg,right,59,Female,normal fundus,0,0,normal
+4413,4413_right.jpg,archive/preprocessed_images/4413_right.jpg,right,58,Male,moderate non proliferative retinopathy,1,0,dr
+4419,4419_right.jpg,archive/preprocessed_images/4419_right.jpg,right,65,Male,moderate non proliferative retinopathy,1,0,dr
+4421,4421_right.jpg,archive/preprocessed_images/4421_right.jpg,right,59,Male,moderate non proliferative retinopathy,1,0,dr
+4452,4452_right.jpg,archive/preprocessed_images/4452_right.jpg,right,48,Female,normal fundus,0,0,normal
+4460,4460_right.jpg,archive/preprocessed_images/4460_right.jpg,right,58,Male,moderate non proliferative retinopathy,1,0,dr
+4472,4472_right.jpg,archive/preprocessed_images/4472_right.jpg,right,66,Male,moderate non proliferative retinopathy,1,0,dr
+4480,4480_right.jpg,archive/preprocessed_images/4480_right.jpg,right,63,Female,moderate non proliferative retinopathy,1,0,dr
+4492,4492_right.jpg,archive/preprocessed_images/4492_right.jpg,right,56,Male,severe nonproliferative retinopathy,1,0,dr
+4494,4494_right.jpg,archive/preprocessed_images/4494_right.jpg,right,60,Male,mild nonproliferative retinopathy,1,0,dr
+4506,4506_right.jpg,archive/preprocessed_images/4506_right.jpg,right,56,Male,normal fundus,0,0,normal
+4525,4525_right.jpg,archive/preprocessed_images/4525_right.jpg,right,48,Male,moderate non proliferative retinopathy,1,0,dr
+4529,4529_right.jpg,archive/preprocessed_images/4529_right.jpg,right,52,Female,moderate non proliferative retinopathy,1,0,dr
+4535,4535_right.jpg,archive/preprocessed_images/4535_right.jpg,right,59,Male,moderate non proliferative retinopathy,1,0,dr
+4547,4547_right.jpg,archive/preprocessed_images/4547_right.jpg,right,49,Female,severe nonproliferative retinopathy,1,0,dr
+4572,4572_right.jpg,archive/preprocessed_images/4572_right.jpg,right,54,Female,moderate non proliferative retinopathy,1,0,dr
+4575,4575_right.jpg,archive/preprocessed_images/4575_right.jpg,right,40,Male,mild nonproliferative retinopathy,1,0,dr
+4576,4576_right.jpg,archive/preprocessed_images/4576_right.jpg,right,50,Female,mild nonproliferative retinopathy,1,0,dr
+4580,4580_right.jpg,archive/preprocessed_images/4580_right.jpg,right,68,Male,mild nonproliferative retinopathy,1,0,dr
+4589,4589_right.jpg,archive/preprocessed_images/4589_right.jpg,right,56,Male,normal fundus,0,0,normal
+4593,4593_right.jpg,archive/preprocessed_images/4593_right.jpg,right,65,Male,moderate non proliferative retinopathy,1,0,dr
+4595,4595_right.jpg,archive/preprocessed_images/4595_right.jpg,right,58,Male,mild nonproliferative retinopathy,1,0,dr
+4596,4596_right.jpg,archive/preprocessed_images/4596_right.jpg,right,30,Female,moderate non proliferative retinopathy,1,0,dr
+4597,4597_right.jpg,archive/preprocessed_images/4597_right.jpg,right,54,Female,moderate non proliferative retinopathy,1,0,dr
+4620,4620_right.jpg,archive/preprocessed_images/4620_right.jpg,right,52,Female,severe nonproliferative retinopathy,1,0,dr
+4623,4623_right.jpg,archive/preprocessed_images/4623_right.jpg,right,55,Male,severe nonproliferative retinopathy,1,0,dr
+4631,4631_right.jpg,archive/preprocessed_images/4631_right.jpg,right,46,Male,proliferative diabetic retinopathy,1,0,dr
+4634,4634_right.jpg,archive/preprocessed_images/4634_right.jpg,right,64,Female,mild nonproliferative retinopathy,1,0,dr
+4644,4644_right.jpg,archive/preprocessed_images/4644_right.jpg,right,60,Female,normal fundus,0,0,normal
+4645,4645_right.jpg,archive/preprocessed_images/4645_right.jpg,right,45,Male,severe nonproliferative retinopathy,1,0,dr
+4664,4664_right.jpg,archive/preprocessed_images/4664_right.jpg,right,63,Male,moderate non proliferative retinopathy,1,0,dr
+4678,4678_right.jpg,archive/preprocessed_images/4678_right.jpg,right,54,Male,mild nonproliferative retinopathy,1,0,dr
+4682,4682_right.jpg,archive/preprocessed_images/4682_right.jpg,right,45,Male,moderate non proliferative retinopathy,1,0,dr
+4683,4683_right.jpg,archive/preprocessed_images/4683_right.jpg,right,58,Male,mild nonproliferative retinopathy,1,0,dr
+4686,4686_right.jpg,archive/preprocessed_images/4686_right.jpg,right,63,Male,proliferative diabetic retinopathy,1,0,dr
+4689,4689_right.jpg,archive/preprocessed_images/4689_right.jpg,right,54,Male,normal fundus,0,0,normal
+25,25_left.jpg,archive/preprocessed_images/25_left.jpg,left,63,Male,normal fundus,0,0,normal
+33,33_left.jpg,archive/preprocessed_images/33_left.jpg,left,60,Female,normal fundus,0,0,normal
+37,37_left.jpg,archive/preprocessed_images/37_left.jpg,left,41,Male,macular epiretinal membrane，mild nonproliferative retinopathy,1,0,dr
+81,81_left.jpg,archive/preprocessed_images/81_left.jpg,left,66,Male,moderate non proliferative retinopathy，cataract,1,0,dr
+91,91_left.jpg,archive/preprocessed_images/91_left.jpg,left,28,Male,normal fundus,0,0,normal
+97,97_left.jpg,archive/preprocessed_images/97_left.jpg,left,64,Female,normal fundus,0,0,normal
+113,113_left.jpg,archive/preprocessed_images/113_left.jpg,left,67,Female,moderate non proliferative retinopathy，epiretinal membrane,1,0,dr
+117,117_left.jpg,archive/preprocessed_images/117_left.jpg,left,65,Female,normal fundus,0,0,normal
+120,120_left.jpg,archive/preprocessed_images/120_left.jpg,left,43,Male,proliferative diabetic retinopathy，hypertensive retinopathy,1,0,dr
+124,124_left.jpg,archive/preprocessed_images/124_left.jpg,left,68,Female,normal fundus,0,0,normal
+127,127_left.jpg,archive/preprocessed_images/127_left.jpg,left,52,Male,proliferative diabetic retinopathy，hypertensive retinopathy,1,0,dr
+151,151_left.jpg,archive/preprocessed_images/151_left.jpg,left,48,Male,normal fundus,0,0,normal
+155,155_left.jpg,archive/preprocessed_images/155_left.jpg,left,40,Male,normal fundus,0,0,normal
+241,241_left.jpg,archive/preprocessed_images/241_left.jpg,left,58,Male,normal fundus,0,0,normal
+249,249_left.jpg,archive/preprocessed_images/249_left.jpg,left,64,Male,moderate non proliferative retinopathy,1,0,dr
+274,274_left.jpg,archive/preprocessed_images/274_left.jpg,left,53,Male,mild nonproliferative retinopathy，epiretinal membrane,1,0,dr
+275,275_left.jpg,archive/preprocessed_images/275_left.jpg,left,61,Female,normal fundus,0,0,normal
+288,288_left.jpg,archive/preprocessed_images/288_left.jpg,left,57,Female,moderate non proliferative retinopathy，epiretinal membrane,1,0,dr
+289,289_left.jpg,archive/preprocessed_images/289_left.jpg,left,57,Male,mild nonproliferative retinopathy，epiretinal membrane,1,0,dr
+309,309_left.jpg,archive/preprocessed_images/309_left.jpg,left,52,Female,moderate non proliferative retinopathy,1,0,dr
+328,328_left.jpg,archive/preprocessed_images/328_left.jpg,left,65,Female,moderate non proliferative retinopathy,1,0,dr
+335,335_left.jpg,archive/preprocessed_images/335_left.jpg,left,50,Female,normal fundus,0,0,normal
+341,341_left.jpg,archive/preprocessed_images/341_left.jpg,left,66,Female,macular epiretinal membrane，moderate non proliferative retinopathy,1,0,dr
+394,394_left.jpg,archive/preprocessed_images/394_left.jpg,left,63,Male,normal fundus,0,0,normal
+423,423_left.jpg,archive/preprocessed_images/423_left.jpg,left,70,Female,normal fundus,0,0,normal
+435,435_left.jpg,archive/preprocessed_images/435_left.jpg,left,68,Male,moderate non proliferative retinopathy,1,0,dr
+437,437_left.jpg,archive/preprocessed_images/437_left.jpg,left,53,Female,normal fundus,0,0,normal
+439,439_left.jpg,archive/preprocessed_images/439_left.jpg,left,79,Male,normal fundus,0,0,normal
+459,459_left.jpg,archive/preprocessed_images/459_left.jpg,left,59,Female,normal fundus，lens dust,0,0,normal
+466,466_left.jpg,archive/preprocessed_images/466_left.jpg,left,62,Male,moderate non proliferative retinopathy,1,0,dr
+496,496_left.jpg,archive/preprocessed_images/496_left.jpg,left,66,Female,normal fundus,0,0,normal
+523,523_left.jpg,archive/preprocessed_images/523_left.jpg,left,61,Female,normal fundus,0,0,normal
+563,563_left.jpg,archive/preprocessed_images/563_left.jpg,left,62,Female,moderate non proliferative retinopathy,1,0,dr
+578,578_left.jpg,archive/preprocessed_images/578_left.jpg,left,42,Male,moderate non proliferative retinopathy,1,0,dr
+588,588_left.jpg,archive/preprocessed_images/588_left.jpg,left,65,Female,normal fundus,0,0,normal
+606,606_left.jpg,archive/preprocessed_images/606_left.jpg,left,54,Male,normal fundus,0,0,normal
+616,616_left.jpg,archive/preprocessed_images/616_left.jpg,left,45,Female,moderate non proliferative retinopathy,1,0,dr
+619,619_left.jpg,archive/preprocessed_images/619_left.jpg,left,56,Female,moderate non proliferative retinopathy,1,0,dr
+625,625_left.jpg,archive/preprocessed_images/625_left.jpg,left,72,Female,cataract，suspected glaucoma,0,1,glaucoma
+633,633_left.jpg,archive/preprocessed_images/633_left.jpg,left,38,Male,normal fundus,0,0,normal
+647,647_left.jpg,archive/preprocessed_images/647_left.jpg,left,64,Male,moderate non proliferative retinopathy，laser spot,1,0,dr
+700,700_left.jpg,archive/preprocessed_images/700_left.jpg,left,60,Male,moderate non proliferative retinopathy，drusen,1,0,dr
+716,716_left.jpg,archive/preprocessed_images/716_left.jpg,left,49,Female,normal fundus,0,0,normal
+718,718_left.jpg,archive/preprocessed_images/718_left.jpg,left,52,Male,moderate non proliferative retinopathy,1,0,dr
+732,732_left.jpg,archive/preprocessed_images/732_left.jpg,left,54,Male,normal fundus,0,0,normal
+734,734_left.jpg,archive/preprocessed_images/734_left.jpg,left,74,Male,normal fundus,0,0,normal
+735,735_left.jpg,archive/preprocessed_images/735_left.jpg,left,77,Male,mild nonproliferative retinopathy,1,0,dr
+763,763_left.jpg,archive/preprocessed_images/763_left.jpg,left,59,Male,moderate non proliferative retinopathy,1,0,dr
+766,766_left.jpg,archive/preprocessed_images/766_left.jpg,left,64,Male,normal fundus,0,0,normal
+769,769_left.jpg,archive/preprocessed_images/769_left.jpg,left,58,Female,mild nonproliferative retinopathy,1,0,dr
+796,796_left.jpg,archive/preprocessed_images/796_left.jpg,left,64,Male,moderate non proliferative retinopathy,1,0,dr
+818,818_left.jpg,archive/preprocessed_images/818_left.jpg,left,52,Male,hypertensive retinopathy，moderate non proliferative retinopathy,1,0,dr
+832,832_left.jpg,archive/preprocessed_images/832_left.jpg,left,61,Male,normal fundus,0,0,normal
+901,901_left.jpg,archive/preprocessed_images/901_left.jpg,left,57,Male,normal fundus,0,0,normal
+925,925_left.jpg,archive/preprocessed_images/925_left.jpg,left,43,Female,normal fundus,0,0,normal
+929,929_left.jpg,archive/preprocessed_images/929_left.jpg,left,55,Male,mild nonproliferative retinopathy,1,0,dr
+934,934_left.jpg,archive/preprocessed_images/934_left.jpg,left,72,Female,diabetic retinopathy,1,0,dr
+944,944_left.jpg,archive/preprocessed_images/944_left.jpg,left,72,Male,moderate non proliferative retinopathy,1,0,dr
+952,952_left.jpg,archive/preprocessed_images/952_left.jpg,left,76,Female,macular epiretinal membrane，mild nonproliferative retinopathy,1,0,dr
+964,964_left.jpg,archive/preprocessed_images/964_left.jpg,left,71,Male,moderate non proliferative retinopathy,1,0,dr
+982,982_left.jpg,archive/preprocessed_images/982_left.jpg,left,65,Male,normal fundus,0,0,normal
+1086,1086_left.jpg,archive/preprocessed_images/1086_left.jpg,left,62,Male,normal fundus,0,0,normal
+1160,1160_left.jpg,archive/preprocessed_images/1160_left.jpg,left,69,Female,normal fundus,0,0,normal
+1165,1165_left.jpg,archive/preprocessed_images/1165_left.jpg,left,44,Male,normal fundus,0,0,normal
+1176,1176_left.jpg,archive/preprocessed_images/1176_left.jpg,left,65,Female,normal fundus,0,0,normal
+1210,1210_left.jpg,archive/preprocessed_images/1210_left.jpg,left,62,Male,glaucoma,0,1,glaucoma
+1213,1213_left.jpg,archive/preprocessed_images/1213_left.jpg,left,76,Male,glaucoma，myopia retinopathy,0,1,glaucoma
+1245,1245_left.jpg,archive/preprocessed_images/1245_left.jpg,left,65,Female,normal fundus,0,0,normal
+1256,1256_left.jpg,archive/preprocessed_images/1256_left.jpg,left,84,Male,glaucoma,0,1,glaucoma
+1276,1276_left.jpg,archive/preprocessed_images/1276_left.jpg,left,63,Male,glaucoma,0,1,glaucoma
+1279,1279_left.jpg,archive/preprocessed_images/1279_left.jpg,left,84,Female,glaucoma，myopia retinopathy,0,1,glaucoma
+1284,1284_left.jpg,archive/preprocessed_images/1284_left.jpg,left,42,Male,glaucoma,0,1,glaucoma
+1301,1301_left.jpg,archive/preprocessed_images/1301_left.jpg,left,68,Male,glaucoma,0,1,glaucoma
+1318,1318_left.jpg,archive/preprocessed_images/1318_left.jpg,left,61,Female,glaucoma,0,1,glaucoma
+1327,1327_left.jpg,archive/preprocessed_images/1327_left.jpg,left,74,Female,glaucoma，macular epiretinal membrane,0,1,glaucoma
+1345,1345_left.jpg,archive/preprocessed_images/1345_left.jpg,left,49,Female,glaucoma,0,1,glaucoma
+1351,1351_left.jpg,archive/preprocessed_images/1351_left.jpg,left,36,Male,glaucoma,0,1,glaucoma
+1388,1388_left.jpg,archive/preprocessed_images/1388_left.jpg,left,62,Male,diabetic retinopathy,1,0,dr
+1419,1419_left.jpg,archive/preprocessed_images/1419_left.jpg,left,67,Female,suspected glaucoma，drusen,0,1,glaucoma
+1428,1428_left.jpg,archive/preprocessed_images/1428_left.jpg,left,71,Female,suspected glaucoma，moderate non proliferative retinopathy,1,1,both
+1434,1434_left.jpg,archive/preprocessed_images/1434_left.jpg,left,54,Male,suspected glaucoma，moderate non proliferative retinopathy,1,1,both
+1439,1439_left.jpg,archive/preprocessed_images/1439_left.jpg,left,60,Female,glaucoma,0,1,glaucoma
+1447,1447_left.jpg,archive/preprocessed_images/1447_left.jpg,left,56,Male,glaucoma,0,1,glaucoma
+1470,1470_left.jpg,archive/preprocessed_images/1470_left.jpg,left,42,Male,glaucoma,0,1,glaucoma
+1474,1474_left.jpg,archive/preprocessed_images/1474_left.jpg,left,79,Female,glaucoma，moderate non proliferative retinopathy,1,1,both
+1477,1477_left.jpg,archive/preprocessed_images/1477_left.jpg,left,71,Female,glaucoma,0,1,glaucoma
+1478,1478_left.jpg,archive/preprocessed_images/1478_left.jpg,left,35,Male,glaucoma,0,1,glaucoma
+1489,1489_left.jpg,archive/preprocessed_images/1489_left.jpg,left,76,Female,glaucoma,0,1,glaucoma
+1977,1977_left.jpg,archive/preprocessed_images/1977_left.jpg,left,70,Male,glaucoma,0,1,glaucoma
+2020,2020_left.jpg,archive/preprocessed_images/2020_left.jpg,left,51,Male,myelinated nerve fibers，suspected glaucoma,0,1,glaucoma
+2030,2030_left.jpg,archive/preprocessed_images/2030_left.jpg,left,66,Male,glaucoma,0,1,glaucoma
+2064,2064_left.jpg,archive/preprocessed_images/2064_left.jpg,left,56,Female,hypertensive retinopathy，diabetic retinopathy,1,0,dr
+2096,2096_left.jpg,archive/preprocessed_images/2096_left.jpg,left,74,Male,mild nonproliferative retinopathy,1,0,dr
+2160,2160_left.jpg,archive/preprocessed_images/2160_left.jpg,left,76,Female,normal fundus,0,0,normal
+2162,2162_left.jpg,archive/preprocessed_images/2162_left.jpg,left,63,Male,normal fundus,0,0,normal
+2164,2164_left.jpg,archive/preprocessed_images/2164_left.jpg,left,67,Male,cataract，mild nonproliferative retinopathy,1,0,dr
+2165,2165_left.jpg,archive/preprocessed_images/2165_left.jpg,left,36,Female,moderate non proliferative retinopathy,1,0,dr
+2174,2174_left.jpg,archive/preprocessed_images/2174_left.jpg,left,65,Female,normal fundus,0,0,normal
+2208,2208_left.jpg,archive/preprocessed_images/2208_left.jpg,left,62,Male,normal fundus，lens dust,0,0,normal
+2334,2334_left.jpg,archive/preprocessed_images/2334_left.jpg,left,63,Female,normal fundus,0,0,normal
+2338,2338_left.jpg,archive/preprocessed_images/2338_left.jpg,left,64,Male,normal fundus,0,0,normal
+2349,2349_left.jpg,archive/preprocessed_images/2349_left.jpg,left,45,Male,normal fundus,0,0,normal
+2360,2360_left.jpg,archive/preprocessed_images/2360_left.jpg,left,66,Male,normal fundus,0,0,normal
+2361,2361_left.jpg,archive/preprocessed_images/2361_left.jpg,left,46,Male,normal fundus,0,0,normal
+2371,2371_left.jpg,archive/preprocessed_images/2371_left.jpg,left,57,Female,normal fundus,0,0,normal
+2390,2390_left.jpg,archive/preprocessed_images/2390_left.jpg,left,67,Male,normal fundus,0,0,normal
+2397,2397_left.jpg,archive/preprocessed_images/2397_left.jpg,left,58,Male,normal fundus,0,0,normal
+2403,2403_left.jpg,archive/preprocessed_images/2403_left.jpg,left,55,Female,normal fundus,0,0,normal
+2408,2408_left.jpg,archive/preprocessed_images/2408_left.jpg,left,78,Female,normal fundus,0,0,normal
+2421,2421_left.jpg,archive/preprocessed_images/2421_left.jpg,left,51,Female,normal fundus,0,0,normal
+2432,2432_left.jpg,archive/preprocessed_images/2432_left.jpg,left,45,Female,normal fundus,0,0,normal
+2433,2433_left.jpg,archive/preprocessed_images/2433_left.jpg,left,33,Female,normal fundus,0,0,normal
+2438,2438_left.jpg,archive/preprocessed_images/2438_left.jpg,left,56,Female,normal fundus,0,0,normal
+2442,2442_left.jpg,archive/preprocessed_images/2442_left.jpg,left,54,Male,normal fundus,0,0,normal
+2456,2456_left.jpg,archive/preprocessed_images/2456_left.jpg,left,48,Male,normal fundus,0,0,normal
+2463,2463_left.jpg,archive/preprocessed_images/2463_left.jpg,left,41,Female,normal fundus,0,0,normal
+2474,2474_left.jpg,archive/preprocessed_images/2474_left.jpg,left,58,Female,normal fundus,0,0,normal
+2475,2475_left.jpg,archive/preprocessed_images/2475_left.jpg,left,53,Male,normal fundus,0,0,normal
+2485,2485_left.jpg,archive/preprocessed_images/2485_left.jpg,left,56,Female,normal fundus,0,0,normal
+2509,2509_left.jpg,archive/preprocessed_images/2509_left.jpg,left,72,Female,normal fundus，lens dust,0,0,normal
+2516,2516_left.jpg,archive/preprocessed_images/2516_left.jpg,left,65,Female,normal fundus，lens dust,0,0,normal
+2521,2521_left.jpg,archive/preprocessed_images/2521_left.jpg,left,78,Female,normal fundus,0,0,normal
+2522,2522_left.jpg,archive/preprocessed_images/2522_left.jpg,left,60,Male,normal fundus,0,0,normal
+2529,2529_left.jpg,archive/preprocessed_images/2529_left.jpg,left,59,Female,normal fundus,0,0,normal
+2546,2546_left.jpg,archive/preprocessed_images/2546_left.jpg,left,37,Male,normal fundus，lens dust,0,0,normal
+2547,2547_left.jpg,archive/preprocessed_images/2547_left.jpg,left,59,Male,normal fundus,0,0,normal
+2548,2548_left.jpg,archive/preprocessed_images/2548_left.jpg,left,49,Male,normal fundus,0,0,normal
+2585,2585_left.jpg,archive/preprocessed_images/2585_left.jpg,left,56,Male,normal fundus,0,0,normal
+2596,2596_left.jpg,archive/preprocessed_images/2596_left.jpg,left,63,Female,normal fundus,0,0,normal
+2597,2597_left.jpg,archive/preprocessed_images/2597_left.jpg,left,61,Male,normal fundus,0,0,normal
+2601,2601_left.jpg,archive/preprocessed_images/2601_left.jpg,left,67,Male,normal fundus,0,0,normal
+2613,2613_left.jpg,archive/preprocessed_images/2613_left.jpg,left,64,Male,normal fundus,0,0,normal
+2617,2617_left.jpg,archive/preprocessed_images/2617_left.jpg,left,65,Male,normal fundus,0,0,normal
+2623,2623_left.jpg,archive/preprocessed_images/2623_left.jpg,left,45,Female,normal fundus,0,0,normal
+2628,2628_left.jpg,archive/preprocessed_images/2628_left.jpg,left,48,Male,normal fundus,0,0,normal
+2640,2640_left.jpg,archive/preprocessed_images/2640_left.jpg,left,49,Male,normal fundus,0,0,normal
+2645,2645_left.jpg,archive/preprocessed_images/2645_left.jpg,left,51,Female,normal fundus,0,0,normal
+2647,2647_left.jpg,archive/preprocessed_images/2647_left.jpg,left,43,Male,normal fundus,0,0,normal
+2651,2651_left.jpg,archive/preprocessed_images/2651_left.jpg,left,55,Female,normal fundus,0,0,normal
+2654,2654_left.jpg,archive/preprocessed_images/2654_left.jpg,left,76,Male,normal fundus,0,0,normal
+2657,2657_left.jpg,archive/preprocessed_images/2657_left.jpg,left,56,Female,normal fundus,0,0,normal
+2658,2658_left.jpg,archive/preprocessed_images/2658_left.jpg,left,48,Male,normal fundus,0,0,normal
+2659,2659_left.jpg,archive/preprocessed_images/2659_left.jpg,left,56,Male,normal fundus,0,0,normal
+2660,2660_left.jpg,archive/preprocessed_images/2660_left.jpg,left,66,Female,normal fundus,0,0,normal
+2667,2667_left.jpg,archive/preprocessed_images/2667_left.jpg,left,68,Female,normal fundus,0,0,normal
+2668,2668_left.jpg,archive/preprocessed_images/2668_left.jpg,left,45,Male,normal fundus,0,0,normal
+2678,2678_left.jpg,archive/preprocessed_images/2678_left.jpg,left,67,Female,normal fundus,0,0,normal
+2687,2687_left.jpg,archive/preprocessed_images/2687_left.jpg,left,52,Male,normal fundus,0,0,normal
+2689,2689_left.jpg,archive/preprocessed_images/2689_left.jpg,left,41,Female,normal fundus,0,0,normal
+2696,2696_left.jpg,archive/preprocessed_images/2696_left.jpg,left,50,Male,normal fundus,0,0,normal
+2698,2698_left.jpg,archive/preprocessed_images/2698_left.jpg,left,74,Female,normal fundus,0,0,normal
+2706,2706_left.jpg,archive/preprocessed_images/2706_left.jpg,left,56,Male,normal fundus,0,0,normal
+2726,2726_left.jpg,archive/preprocessed_images/2726_left.jpg,left,48,Female,normal fundus，lens dust,0,0,normal
+2732,2732_left.jpg,archive/preprocessed_images/2732_left.jpg,left,43,Female,normal fundus,0,0,normal
+2733,2733_left.jpg,archive/preprocessed_images/2733_left.jpg,left,56,Male,normal fundus,0,0,normal
+2765,2765_left.jpg,archive/preprocessed_images/2765_left.jpg,left,65,Male,normal fundus,0,0,normal
+2771,2771_left.jpg,archive/preprocessed_images/2771_left.jpg,left,48,Female,normal fundus,0,0,normal
+2778,2778_left.jpg,archive/preprocessed_images/2778_left.jpg,left,56,Female,normal fundus,0,0,normal
+2804,2804_left.jpg,archive/preprocessed_images/2804_left.jpg,left,60,Male,normal fundus,0,0,normal
+2810,2810_left.jpg,archive/preprocessed_images/2810_left.jpg,left,48,Female,normal fundus,0,0,normal
+2828,2828_left.jpg,archive/preprocessed_images/2828_left.jpg,left,60,Male,normal fundus,0,0,normal
+2831,2831_left.jpg,archive/preprocessed_images/2831_left.jpg,left,76,Female,normal fundus,0,0,normal
+2859,2859_left.jpg,archive/preprocessed_images/2859_left.jpg,left,69,Male,normal fundus,0,0,normal
+2862,2862_left.jpg,archive/preprocessed_images/2862_left.jpg,left,51,Female,normal fundus,0,0,normal
+2876,2876_left.jpg,archive/preprocessed_images/2876_left.jpg,left,67,Female,normal fundus,0,0,normal
+2880,2880_left.jpg,archive/preprocessed_images/2880_left.jpg,left,49,Male,normal fundus,0,0,normal
+2881,2881_left.jpg,archive/preprocessed_images/2881_left.jpg,left,66,Male,normal fundus,0,0,normal
+2884,2884_left.jpg,archive/preprocessed_images/2884_left.jpg,left,82,Female,normal fundus,0,0,normal
+2890,2890_left.jpg,archive/preprocessed_images/2890_left.jpg,left,53,Female,normal fundus,0,0,normal
+2898,2898_left.jpg,archive/preprocessed_images/2898_left.jpg,left,54,Male,normal fundus,0,0,normal
+2904,2904_left.jpg,archive/preprocessed_images/2904_left.jpg,left,26,Male,normal fundus,0,0,normal
+2912,2912_left.jpg,archive/preprocessed_images/2912_left.jpg,left,40,Male,normal fundus,0,0,normal
+2916,2916_left.jpg,archive/preprocessed_images/2916_left.jpg,left,61,Male,normal fundus,0,0,normal
+2919,2919_left.jpg,archive/preprocessed_images/2919_left.jpg,left,63,Male,normal fundus,0,0,normal
+2940,2940_left.jpg,archive/preprocessed_images/2940_left.jpg,left,35,Female,normal fundus,0,0,normal
+2941,2941_left.jpg,archive/preprocessed_images/2941_left.jpg,left,55,Male,normal fundus,0,0,normal
+2955,2955_left.jpg,archive/preprocessed_images/2955_left.jpg,left,53,Female,normal fundus,0,0,normal
+2956,2956_left.jpg,archive/preprocessed_images/2956_left.jpg,left,49,Male,normal fundus,0,0,normal
+2957,2957_left.jpg,archive/preprocessed_images/2957_left.jpg,left,62,Female,normal fundus,0,0,normal
+2975,2975_left.jpg,archive/preprocessed_images/2975_left.jpg,left,71,Female,normal fundus,0,0,normal
+2984,2984_left.jpg,archive/preprocessed_images/2984_left.jpg,left,53,Male,normal fundus,0,0,normal
+2986,2986_left.jpg,archive/preprocessed_images/2986_left.jpg,left,75,Male,normal fundus,0,0,normal
+2988,2988_left.jpg,archive/preprocessed_images/2988_left.jpg,left,58,Female,normal fundus,0,0,normal
+2991,2991_left.jpg,archive/preprocessed_images/2991_left.jpg,left,30,Female,normal fundus,0,0,normal
+2997,2997_left.jpg,archive/preprocessed_images/2997_left.jpg,left,55,Female,normal fundus,0,0,normal
+2999,2999_left.jpg,archive/preprocessed_images/2999_left.jpg,left,63,Male,normal fundus,0,0,normal
+3003,3003_left.jpg,archive/preprocessed_images/3003_left.jpg,left,59,Male,normal fundus,0,0,normal
+3005,3005_left.jpg,archive/preprocessed_images/3005_left.jpg,left,67,Female,normal fundus,0,0,normal
+3014,3014_left.jpg,archive/preprocessed_images/3014_left.jpg,left,55,Female,normal fundus,0,0,normal
+3036,3036_left.jpg,archive/preprocessed_images/3036_left.jpg,left,58,Female,normal fundus,0,0,normal
+3045,3045_left.jpg,archive/preprocessed_images/3045_left.jpg,left,32,Female,normal fundus,0,0,normal
+3051,3051_left.jpg,archive/preprocessed_images/3051_left.jpg,left,56,Male,normal fundus,0,0,normal
+3064,3064_left.jpg,archive/preprocessed_images/3064_left.jpg,left,62,Female,normal fundus,0,0,normal
+3067,3067_left.jpg,archive/preprocessed_images/3067_left.jpg,left,62,Female,normal fundus,0,0,normal
+3068,3068_left.jpg,archive/preprocessed_images/3068_left.jpg,left,58,Male,normal fundus,0,0,normal
+3076,3076_left.jpg,archive/preprocessed_images/3076_left.jpg,left,59,Female,normal fundus,0,0,normal
+3077,3077_left.jpg,archive/preprocessed_images/3077_left.jpg,left,52,Male,normal fundus,0,0,normal
+3080,3080_left.jpg,archive/preprocessed_images/3080_left.jpg,left,76,Male,normal fundus,0,0,normal
+3082,3082_left.jpg,archive/preprocessed_images/3082_left.jpg,left,64,Male,normal fundus,0,0,normal
+3087,3087_left.jpg,archive/preprocessed_images/3087_left.jpg,left,54,Female,normal fundus,0,0,normal
+3089,3089_left.jpg,archive/preprocessed_images/3089_left.jpg,left,56,Male,normal fundus,0,0,normal
+3095,3095_left.jpg,archive/preprocessed_images/3095_left.jpg,left,74,Male,normal fundus,0,0,normal
+3107,3107_left.jpg,archive/preprocessed_images/3107_left.jpg,left,44,Male,normal fundus,0,0,normal
+3108,3108_left.jpg,archive/preprocessed_images/3108_left.jpg,left,62,Female,normal fundus,0,0,normal
+3113,3113_left.jpg,archive/preprocessed_images/3113_left.jpg,left,63,Male,normal fundus,0,0,normal
+3122,3122_left.jpg,archive/preprocessed_images/3122_left.jpg,left,49,Female,normal fundus,0,0,normal
+3125,3125_left.jpg,archive/preprocessed_images/3125_left.jpg,left,52,Male,normal fundus,0,0,normal
+3134,3134_left.jpg,archive/preprocessed_images/3134_left.jpg,left,33,Male,normal fundus,0,0,normal
+3141,3141_left.jpg,archive/preprocessed_images/3141_left.jpg,left,47,Male,normal fundus,0,0,normal
+3142,3142_left.jpg,archive/preprocessed_images/3142_left.jpg,left,61,Male,normal fundus,0,0,normal
+3152,3152_left.jpg,archive/preprocessed_images/3152_left.jpg,left,62,Male,normal fundus,0,0,normal
+3154,3154_left.jpg,archive/preprocessed_images/3154_left.jpg,left,55,Female,normal fundus，lens dust,0,0,normal
+3163,3163_left.jpg,archive/preprocessed_images/3163_left.jpg,left,45,Male,normal fundus,0,0,normal
+3169,3169_left.jpg,archive/preprocessed_images/3169_left.jpg,left,63,Male,normal fundus,0,0,normal
+3177,3177_left.jpg,archive/preprocessed_images/3177_left.jpg,left,66,Female,normal fundus,0,0,normal
+3180,3180_left.jpg,archive/preprocessed_images/3180_left.jpg,left,61,Female,normal fundus,0,0,normal
+3182,3182_left.jpg,archive/preprocessed_images/3182_left.jpg,left,53,Female,normal fundus,0,0,normal
+3193,3193_left.jpg,archive/preprocessed_images/3193_left.jpg,left,54,Female,normal fundus,0,0,normal
+3207,3207_left.jpg,archive/preprocessed_images/3207_left.jpg,left,47,Female,normal fundus,0,0,normal
+3212,3212_left.jpg,archive/preprocessed_images/3212_left.jpg,left,64,Male,normal fundus,0,0,normal
+3221,3221_left.jpg,archive/preprocessed_images/3221_left.jpg,left,53,Male,normal fundus,0,0,normal
+3225,3225_left.jpg,archive/preprocessed_images/3225_left.jpg,left,67,Male,normal fundus,0,0,normal
+3234,3234_left.jpg,archive/preprocessed_images/3234_left.jpg,left,60,Male,normal fundus,0,0,normal
+3246,3246_left.jpg,archive/preprocessed_images/3246_left.jpg,left,42,Male,normal fundus,0,0,normal
+3258,3258_left.jpg,archive/preprocessed_images/3258_left.jpg,left,64,Female,normal fundus,0,0,normal
+3266,3266_left.jpg,archive/preprocessed_images/3266_left.jpg,left,57,Female,normal fundus,0,0,normal
+3271,3271_left.jpg,archive/preprocessed_images/3271_left.jpg,left,42,Female,normal fundus,0,0,normal
+3292,3292_left.jpg,archive/preprocessed_images/3292_left.jpg,left,57,Female,normal fundus,0,0,normal
+3293,3293_left.jpg,archive/preprocessed_images/3293_left.jpg,left,46,Male,normal fundus,0,0,normal
+3302,3302_left.jpg,archive/preprocessed_images/3302_left.jpg,left,56,Male,normal fundus,0,0,normal
+3330,3330_left.jpg,archive/preprocessed_images/3330_left.jpg,left,49,Male,normal fundus,0,0,normal
+3350,3350_left.jpg,archive/preprocessed_images/3350_left.jpg,left,30,Male,normal fundus,0,0,normal
+3361,3361_left.jpg,archive/preprocessed_images/3361_left.jpg,left,64,Male,normal fundus,0,0,normal
+3362,3362_left.jpg,archive/preprocessed_images/3362_left.jpg,left,55,Female,normal fundus,0,0,normal
+3366,3366_left.jpg,archive/preprocessed_images/3366_left.jpg,left,54,Female,normal fundus,0,0,normal
+3375,3375_left.jpg,archive/preprocessed_images/3375_left.jpg,left,54,Male,normal fundus,0,0,normal
+3380,3380_left.jpg,archive/preprocessed_images/3380_left.jpg,left,60,Female,normal fundus,0,0,normal
+3385,3385_left.jpg,archive/preprocessed_images/3385_left.jpg,left,43,Male,normal fundus,0,0,normal
+3386,3386_left.jpg,archive/preprocessed_images/3386_left.jpg,left,49,Male,normal fundus,0,0,normal
+3407,3407_left.jpg,archive/preprocessed_images/3407_left.jpg,left,52,Male,normal fundus,0,0,normal
+3412,3412_left.jpg,archive/preprocessed_images/3412_left.jpg,left,70,Female,normal fundus,0,0,normal
+3415,3415_left.jpg,archive/preprocessed_images/3415_left.jpg,left,70,Female,normal fundus,0,0,normal
+3431,3431_left.jpg,archive/preprocessed_images/3431_left.jpg,left,51,Female,normal fundus,0,0,normal
+3437,3437_left.jpg,archive/preprocessed_images/3437_left.jpg,left,42,Female,normal fundus,0,0,normal
+3439,3439_left.jpg,archive/preprocessed_images/3439_left.jpg,left,61,Female,normal fundus,0,0,normal
+3440,3440_left.jpg,archive/preprocessed_images/3440_left.jpg,left,63,Male,normal fundus,0,0,normal
+3443,3443_left.jpg,archive/preprocessed_images/3443_left.jpg,left,65,Male,normal fundus,0,0,normal
+3445,3445_left.jpg,archive/preprocessed_images/3445_left.jpg,left,51,Male,normal fundus,0,0,normal
+3939,3939_left.jpg,archive/preprocessed_images/3939_left.jpg,left,59,Male,severe nonproliferative retinopathy，hypertensive retinopathy,1,0,dr
+3944,3944_left.jpg,archive/preprocessed_images/3944_left.jpg,left,38,Female,moderate non proliferative retinopathy,1,0,dr
+3946,3946_left.jpg,archive/preprocessed_images/3946_left.jpg,left,55,Male,mild nonproliferative retinopathy,1,0,dr
+3948,3948_left.jpg,archive/preprocessed_images/3948_left.jpg,left,45,Male,moderate non proliferative retinopathy,1,0,dr
+3952,3952_left.jpg,archive/preprocessed_images/3952_left.jpg,left,56,Male,moderate non proliferative retinopathy,1,0,dr
+3956,3956_left.jpg,archive/preprocessed_images/3956_left.jpg,left,42,Male,moderate non proliferative retinopathy,1,0,dr
+3961,3961_left.jpg,archive/preprocessed_images/3961_left.jpg,left,46,Male,normal fundus,0,0,normal
+3970,3970_left.jpg,archive/preprocessed_images/3970_left.jpg,left,59,Female,normal fundus,0,0,normal
+3986,3986_left.jpg,archive/preprocessed_images/3986_left.jpg,left,69,Female,severe nonproliferative retinopathy，hypertensive retinopathy,1,0,dr
+3996,3996_left.jpg,archive/preprocessed_images/3996_left.jpg,left,44,Female,severe nonproliferative retinopathy,1,0,dr
+4012,4012_left.jpg,archive/preprocessed_images/4012_left.jpg,left,56,Female,mild nonproliferative retinopathy，hypertensive retinopathy,1,0,dr
+4016,4016_left.jpg,archive/preprocessed_images/4016_left.jpg,left,35,Female,moderate non proliferative retinopathy,1,0,dr
+4030,4030_left.jpg,archive/preprocessed_images/4030_left.jpg,left,49,Female,mild nonproliferative retinopathy,1,0,dr
+4035,4035_left.jpg,archive/preprocessed_images/4035_left.jpg,left,58,Male,mild nonproliferative retinopathy,1,0,dr
+4041,4041_left.jpg,archive/preprocessed_images/4041_left.jpg,left,57,Female,moderate non proliferative retinopathy,1,0,dr
+4044,4044_left.jpg,archive/preprocessed_images/4044_left.jpg,left,62,Male,moderate non proliferative retinopathy,1,0,dr
+4045,4045_left.jpg,archive/preprocessed_images/4045_left.jpg,left,68,Female,mild nonproliferative retinopathy,1,0,dr
+4053,4053_left.jpg,archive/preprocessed_images/4053_left.jpg,left,58,Male,mild nonproliferative retinopathy,1,0,dr
+4058,4058_left.jpg,archive/preprocessed_images/4058_left.jpg,left,61,Male,normal fundus,0,0,normal
+4066,4066_left.jpg,archive/preprocessed_images/4066_left.jpg,left,80,Female,moderate non proliferative retinopathy,1,0,dr
+4077,4077_left.jpg,archive/preprocessed_images/4077_left.jpg,left,45,Female,mild nonproliferative retinopathy，hypertensive retinopathy,1,0,dr
+4080,4080_left.jpg,archive/preprocessed_images/4080_left.jpg,left,44,Male,moderate non proliferative retinopathy,1,0,dr
+4089,4089_left.jpg,archive/preprocessed_images/4089_left.jpg,left,58,Female,moderate non proliferative retinopathy,1,0,dr
+4094,4094_left.jpg,archive/preprocessed_images/4094_left.jpg,left,65,Female,severe nonproliferative retinopathy,1,0,dr
+4096,4096_left.jpg,archive/preprocessed_images/4096_left.jpg,left,61,Female,mild nonproliferative retinopathy,1,0,dr
+4106,4106_left.jpg,archive/preprocessed_images/4106_left.jpg,left,54,Female,normal fundus,0,0,normal
+4111,4111_left.jpg,archive/preprocessed_images/4111_left.jpg,left,70,Male,normal fundus,0,0,normal
+4113,4113_left.jpg,archive/preprocessed_images/4113_left.jpg,left,50,Male,moderate non proliferative retinopathy,1,0,dr
+4131,4131_left.jpg,archive/preprocessed_images/4131_left.jpg,left,56,Female,proliferative diabetic retinopathy,1,0,dr
+4139,4139_left.jpg,archive/preprocessed_images/4139_left.jpg,left,61,Male,mild nonproliferative retinopathy,1,0,dr
+4146,4146_left.jpg,archive/preprocessed_images/4146_left.jpg,left,57,Female,normal fundus,0,0,normal
+4152,4152_left.jpg,archive/preprocessed_images/4152_left.jpg,left,66,Female,normal fundus,0,0,normal
+4154,4154_left.jpg,archive/preprocessed_images/4154_left.jpg,left,63,Female,normal fundus,0,0,normal
+4161,4161_left.jpg,archive/preprocessed_images/4161_left.jpg,left,55,Female,moderate non proliferative retinopathy,1,0,dr
+4171,4171_left.jpg,archive/preprocessed_images/4171_left.jpg,left,62,Female,moderate non proliferative retinopathy,1,0,dr
+4185,4185_left.jpg,archive/preprocessed_images/4185_left.jpg,left,65,Female,moderate non proliferative retinopathy,1,0,dr
+4197,4197_left.jpg,archive/preprocessed_images/4197_left.jpg,left,41,Female,normal fundus,0,0,normal
+4198,4198_left.jpg,archive/preprocessed_images/4198_left.jpg,left,58,Female,moderate non proliferative retinopathy,1,0,dr
+4214,4214_left.jpg,archive/preprocessed_images/4214_left.jpg,left,45,Male,mild nonproliferative retinopathy，hypertensive retinopathy,1,0,dr
+4222,4222_left.jpg,archive/preprocessed_images/4222_left.jpg,left,38,Male,moderate non proliferative retinopathy,1,0,dr
+4239,4239_left.jpg,archive/preprocessed_images/4239_left.jpg,left,62,Male,mild nonproliferative retinopathy,1,0,dr
+4245,4245_left.jpg,archive/preprocessed_images/4245_left.jpg,left,56,Male,normal fundus,0,0,normal
+4246,4246_left.jpg,archive/preprocessed_images/4246_left.jpg,left,56,Female,moderate non proliferative retinopathy,1,0,dr
+4249,4249_left.jpg,archive/preprocessed_images/4249_left.jpg,left,66,Female,mild nonproliferative retinopathy,1,0,dr
+4251,4251_left.jpg,archive/preprocessed_images/4251_left.jpg,left,49,Male,mild nonproliferative retinopathy,1,0,dr
+4268,4268_left.jpg,archive/preprocessed_images/4268_left.jpg,left,50,Male,severe nonproliferative retinopathy,1,0,dr
+4283,4283_left.jpg,archive/preprocessed_images/4283_left.jpg,left,61,Male,normal fundus,0,0,normal
+4294,4294_left.jpg,archive/preprocessed_images/4294_left.jpg,left,57,Female,proliferative diabetic retinopathy,1,0,dr
+4295,4295_left.jpg,archive/preprocessed_images/4295_left.jpg,left,67,Female,mild nonproliferative retinopathy,1,0,dr
+4302,4302_left.jpg,archive/preprocessed_images/4302_left.jpg,left,44,Male,mild nonproliferative retinopathy,1,0,dr
+4320,4320_left.jpg,archive/preprocessed_images/4320_left.jpg,left,56,Male,moderate non proliferative retinopathy,1,0,dr
+4322,4322_left.jpg,archive/preprocessed_images/4322_left.jpg,left,45,Male,moderate non proliferative retinopathy,1,0,dr
+4330,4330_left.jpg,archive/preprocessed_images/4330_left.jpg,left,57,Female,normal fundus,0,0,normal
+4331,4331_left.jpg,archive/preprocessed_images/4331_left.jpg,left,75,Male,moderate non proliferative retinopathy,1,0,dr
+4332,4332_left.jpg,archive/preprocessed_images/4332_left.jpg,left,43,Male,moderate non proliferative retinopathy,1,0,dr
+4336,4336_left.jpg,archive/preprocessed_images/4336_left.jpg,left,54,Male,normal fundus,0,0,normal
+4341,4341_left.jpg,archive/preprocessed_images/4341_left.jpg,left,50,Male,severe nonproliferative retinopathy,1,0,dr
+4343,4343_left.jpg,archive/preprocessed_images/4343_left.jpg,left,45,Male,normal fundus,0,0,normal
+4351,4351_left.jpg,archive/preprocessed_images/4351_left.jpg,left,38,Male,mild nonproliferative retinopathy,1,0,dr
+4354,4354_left.jpg,archive/preprocessed_images/4354_left.jpg,left,39,Male,moderate non proliferative retinopathy,1,0,dr
+4358,4358_left.jpg,archive/preprocessed_images/4358_left.jpg,left,34,Male,moderate non proliferative retinopathy,1,0,dr
+4368,4368_left.jpg,archive/preprocessed_images/4368_left.jpg,left,38,Male,normal fundus,0,0,normal
+4374,4374_left.jpg,archive/preprocessed_images/4374_left.jpg,left,58,Female,normal fundus,0,0,normal
+4381,4381_left.jpg,archive/preprocessed_images/4381_left.jpg,left,56,Male,severe nonproliferative retinopathy,1,0,dr
+4386,4386_left.jpg,archive/preprocessed_images/4386_left.jpg,left,54,Female,severe nonproliferative retinopathy,1,0,dr
+4392,4392_left.jpg,archive/preprocessed_images/4392_left.jpg,left,17,Male,normal fundus,0,0,normal
+4399,4399_left.jpg,archive/preprocessed_images/4399_left.jpg,left,62,Male,mild nonproliferative retinopathy,1,0,dr
+4403,4403_left.jpg,archive/preprocessed_images/4403_left.jpg,left,56,Male,mild nonproliferative retinopathy,1,0,dr
+4408,4408_left.jpg,archive/preprocessed_images/4408_left.jpg,left,59,Female,mild nonproliferative retinopathy,1,0,dr
+4413,4413_left.jpg,archive/preprocessed_images/4413_left.jpg,left,58,Male,moderate non proliferative retinopathy,1,0,dr
+4419,4419_left.jpg,archive/preprocessed_images/4419_left.jpg,left,65,Male,moderate non proliferative retinopathy,1,0,dr
+4421,4421_left.jpg,archive/preprocessed_images/4421_left.jpg,left,59,Male,moderate non proliferative retinopathy,1,0,dr
+4452,4452_left.jpg,archive/preprocessed_images/4452_left.jpg,left,48,Female,mild nonproliferative retinopathy,1,0,dr
+4472,4472_left.jpg,archive/preprocessed_images/4472_left.jpg,left,66,Male,moderate non proliferative retinopathy,1,0,dr
+4480,4480_left.jpg,archive/preprocessed_images/4480_left.jpg,left,63,Female,moderate non proliferative retinopathy,1,0,dr
+4492,4492_left.jpg,archive/preprocessed_images/4492_left.jpg,left,56,Male,severe nonproliferative retinopathy,1,0,dr
+4494,4494_left.jpg,archive/preprocessed_images/4494_left.jpg,left,60,Male,mild nonproliferative retinopathy,1,0,dr
+4506,4506_left.jpg,archive/preprocessed_images/4506_left.jpg,left,56,Male,moderate non proliferative retinopathy,1,0,dr
+4525,4525_left.jpg,archive/preprocessed_images/4525_left.jpg,left,48,Male,moderate non proliferative retinopathy,1,0,dr
+4529,4529_left.jpg,archive/preprocessed_images/4529_left.jpg,left,52,Female,moderate non proliferative retinopathy,1,0,dr
+4535,4535_left.jpg,archive/preprocessed_images/4535_left.jpg,left,59,Male,normal fundus,0,0,normal
+4547,4547_left.jpg,archive/preprocessed_images/4547_left.jpg,left,49,Female,severe nonproliferative retinopathy,1,0,dr
+4572,4572_left.jpg,archive/preprocessed_images/4572_left.jpg,left,54,Female,moderate non proliferative retinopathy,1,0,dr
+4575,4575_left.jpg,archive/preprocessed_images/4575_left.jpg,left,40,Male,mild nonproliferative retinopathy,1,0,dr
+4576,4576_left.jpg,archive/preprocessed_images/4576_left.jpg,left,50,Female,normal fundus,0,0,normal
+4588,4588_left.jpg,archive/preprocessed_images/4588_left.jpg,left,64,Female,mild nonproliferative retinopathy,1,0,dr
+4589,4589_left.jpg,archive/preprocessed_images/4589_left.jpg,left,56,Male,moderate non proliferative retinopathy,1,0,dr
+4593,4593_left.jpg,archive/preprocessed_images/4593_left.jpg,left,65,Male,severe nonproliferative retinopathy,1,0,dr
+4595,4595_left.jpg,archive/preprocessed_images/4595_left.jpg,left,58,Male,moderate non proliferative retinopathy,1,0,dr
+4596,4596_left.jpg,archive/preprocessed_images/4596_left.jpg,left,30,Female,moderate non proliferative retinopathy,1,0,dr
+4597,4597_left.jpg,archive/preprocessed_images/4597_left.jpg,left,54,Female,moderate non proliferative retinopathy,1,0,dr
+4620,4620_left.jpg,archive/preprocessed_images/4620_left.jpg,left,52,Female,severe nonproliferative retinopathy,1,0,dr
+4623,4623_left.jpg,archive/preprocessed_images/4623_left.jpg,left,55,Male,severe nonproliferative retinopathy,1,0,dr
+4631,4631_left.jpg,archive/preprocessed_images/4631_left.jpg,left,46,Male,severe nonproliferative retinopathy,1,0,dr
+4634,4634_left.jpg,archive/preprocessed_images/4634_left.jpg,left,64,Female,moderate non proliferative retinopathy,1,0,dr
+4644,4644_left.jpg,archive/preprocessed_images/4644_left.jpg,left,60,Female,mild nonproliferative retinopathy,1,0,dr
+4645,4645_left.jpg,archive/preprocessed_images/4645_left.jpg,left,45,Male,severe nonproliferative retinopathy,1,0,dr
+4664,4664_left.jpg,archive/preprocessed_images/4664_left.jpg,left,63,Male,mild nonproliferative retinopathy,1,0,dr
+4678,4678_left.jpg,archive/preprocessed_images/4678_left.jpg,left,54,Male,mild nonproliferative retinopathy,1,0,dr
+4682,4682_left.jpg,archive/preprocessed_images/4682_left.jpg,left,45,Male,mild nonproliferative retinopathy,1,0,dr
+4683,4683_left.jpg,archive/preprocessed_images/4683_left.jpg,left,58,Male,normal fundus,0,0,normal
+4686,4686_left.jpg,archive/preprocessed_images/4686_left.jpg,left,63,Male,severe nonproliferative retinopathy,1,0,dr
+4689,4689_left.jpg,archive/preprocessed_images/4689_left.jpg,left,54,Male,mild nonproliferative retinopathy,1,0,dr
